@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="aurora_bg">#0B0A0F</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="home_card">#17151F</color>
+    <color name="home_banner">#241C3D</color>
+    <color name="accent_purple">#6A5AE0</color>
+    <color name="status_overdue">#E24B4A</color>
+    <color name="status_near">#EFAF4A</color>
+
+    <!-- Added for Credit + Stock screens -->
+    <color name="status_ok">#4CC98A</color>
+    <color name="input_bg">#1E1A2B</color>
+    <color name="input_stroke">#332C4A</color>
+    <color name="warn_bg">#3A2C15</color>
+    <color name="step_button_bg">#211C30</color>
+</resources>

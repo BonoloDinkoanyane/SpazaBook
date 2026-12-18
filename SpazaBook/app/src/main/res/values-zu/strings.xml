@@ -1,0 +1,239 @@
+<resources>
+
+    <string name="app_name">Spaza Book</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Siyakwamukela futhi</string>
+    <string name="use_fingerprint">Sebenzisa isigxivizo somunwe ukungena</string>
+    <string name="fingerprint">Ngena ngesigxivizo somunwe</string>
+    <string name="login_tagline">Isikweletu nesitoko, ephaketheni lakho</string>
+    <string name="login_prompt">Ngena esitolo sakho</string>
+    <string name="login_prompt_subtitle">Sebenzisa i-akhawunti yakho ye-Google ukuqhubeka</string>
+    <string name="sign_in_with_google">Qhubeka nge-Google</string>
+    <string name="login_offline_note">Isebenza ungekho ku-inthanethi uma usungenile</string>
+    <string name="signing_in">Iyangena…</string>
+    <string name="error_no_connection">Xhumeka ku-inthanethi ukuze ungene</string>
+    <string name="error_sign_in_failed">Ukungena kuhlulekile. Sicela uzame futhi</string>
+    <string name="error_sign_in_cancelled">Ukungena kukhanselwe</string>
+
+    <!-- Home -->
+    <string name="home_shop_name">Madiba Tuck Shop</string>
+    <string name="home_owed_label">Esikweletwa isitolo</string>
+    <string name="home_owed_amount">R4 815</string>
+    <string name="home_owed_sub">kubathengi abangu-27</string>
+    <string name="paid_today">Kukhokhiwe namuhla</string>
+    <string name="paid_this_week">Kukhokhiwe kuleli viki</string>
+    <string name="paid_this_month">Kukhokhiwe kule nyanga</string>
+    <string name="filter_day">Usuku</string>
+    <string name="filter_week">Iviki</string>
+    <string name="filter_month">Inyanga</string>
+    <string name="log_credit_sale">Rekhoda ukuthengisa ngesikweletu</string>
+    <string name="take_payment">Thatha inkokhelo</string>
+
+    <string name="home_customers">Ababethengi</string>
+    <string name="home_stock_items">Izinto zesitoko</string>
+    <string name="home_stock_value">Inani lesitoko</string>
+    <string name="home_alerts">Izexwayiso</string>
+
+    <!-- Biometric card -->
+    <string name="settings_biometric_title">Ukungena ngesigxivizo</string>
+    <string name="settings_biometric_sub">Sebenzisa isigxivizo somunwe noma ubuso</string>
+    <string name="settings_biometric_enable">Vula</string>
+    <string name="settings_biometric_require">Kuyadingeka</string>
+
+    <string name="needs_attention">Kudinga ukunakwa</string>
+    <string name="attention_summary">%1$d zedlulelwe yisikhathi · %2$d seziseduze nomkhawulo · R%3$d esengcupheni</string>
+    <string name="stock_running_out">Isitoko siyaphela</string>
+    <string name="status_overdue">Kudlulelwe yisikhathi</string>
+    <string name="status_near_limit">Sekuseduze nomkhawulo</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Ekhaya</string>
+    <string name="tab_credit">Izikweletu</string>
+    <string name="tab_stock">Isitoko</string>
+    <string name="tab_sync">Vumelanisa</string>
+    <string name="tab_settings">Izilungiselelo</string>
+
+    <!-- Sync -->
+    <string name="sync_title">Vumelanisa</string>
+    <string name="sync_subtitle">Izinguquko ezenziwe ungekho ku-inthanethi zilayishwa lapha</string>
+    <string name="sync_pending_label">IZINGUQUKO EZILINDILE</string>
+    <string name="sync_pending">Izinguquko ezingu-%1$d zilindele ukulayishwa</string>
+    <string name="sync_up_to_date">Zonke izinguquko ziyavumelaniswa</string>
+    <string name="sync_now_btn">Vumelanisa manje</string>
+    <string name="sync_syncing">Iyavumelanisa…</string>
+    <string name="sync_result">Kuvumelanisiwe %1$d · %2$d zisalindile</string>
+    <string name="sync_offline">Ungekho ku-inthanethi — %1$d zilindile</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Izilungiselelo</string>
+    <string name="settings_profile_header">Iphrofayili yesitolo</string>
+    <string name="settings_contact_sample">071 234 5678</string>
+    <string name="settings_edit">Hlela</string>
+    <string name="settings_language_header">Ulimi</string>
+    <string name="settings_about_header">Mayelana</string>
+    <string name="settings_about_app">SpazaBook</string>
+    <string name="settings_about_desc">Incwadi yezikweletu nesitoko sesitolo sasekhaya</string>
+    <string name="settings_about_version">Inguqulo 1.0.0</string>
+
+    <string name="lang_english_title">English</string>
+    <string name="lang_english_terms">Credit book · Stock · Sync</string>
+    <string name="lang_zulu_title">isiZulu</string>
+    <string name="lang_zulu_terms">Isikweletu · Isitoko · Vumelanisa</string>
+    <string name="lang_afrikaans_title">Afrikaans</string>
+    <string name="lang_afrikaans_terms">Kredietboek · Voorraad · Sinkroniseer</string>
+
+    <!-- Credit rules -->
+    <string name="settings_credit_header">Imithetho yesikweletu</string>
+    <string name="credit_default_limit_label">Umkhawulo wesikweletu ojwayelekile</string>
+    <string name="credit_default_limit_value">R300</string>
+    <string name="credit_overdue_label">Maka njengodlulelwe yisikhathi ngemuva kwa</string>
+    <string name="credit_overdue_value">izinsuku ezingu-30</string>
+    <string name="credit_nearlimit_label">Isixwayiso sokusondela emkhawulweni ku</string>
+    <string name="credit_nearlimit_sub">Umthetho womkhawulo, hhayi amaphuzu</string>
+    <string name="credit_nearlimit_value">80%</string>
+    <string name="credit_warn_overlimit">Xwayisa ngaphambi kokuthengisa ngale komkhawulo</string>
+
+    <string name="settings_data_header">Isitolo nedatha</string>
+    <string name="settings_shop_details">Imininingwane yesitolo</string>
+    <string name="settings_export">Layisha zonke izitatimende</string>
+    <string name="settings_export_value">CSV / PDF</string>
+    <string name="coming_soon_export">Ukulayisha izitatimende (CSV / PDF) kuhlelelwe i-POE yokugcina, uma isitoreji se-cloud sesixhunyiwe.</string>
+
+    <string name="settings_edit_profile_title">Hlela iphrofayili yesitolo</string>
+    <string name="hint_shop_name">Igama lesitolo</string>
+    <string name="hint_shop_contact">Inombolo yokuxhumana</string>
+    <string name="action_save">Gcina</string>
+    <string name="action_cancel">Khansela</string>
+
+    <!-- Auto-hold indicators (#32) -->
+    <string name="status_on_hold">Kumisiwe</string>
+    <string name="hold_reason_over_limit">Isikhathi sokukhokha sesidlulile</string>
+    <string name="hold_reason_overdue"> Kudlule umkhawulo </string>
+    <string name="hold_reason_both">Isikhathi &amp;sesindlulile</string>
+
+    <!-- Coming soon -->
+    <string name="coming_soon_title">Kuyeza maduze</string>
+    <string name="coming_soon_sync">Ukuvumelanisa ungekho ku-inthanethi kuhlelelwe i-POE yokugcina - kuzogcina izenzo zakho ungekho ku-inthanethi bese kuvumelanisa uma uxhumeka futhi.</string>
+    <string name="action_ok">Ngiyezwa</string>
+
+    <!-- Credit book -->
+    <string name="credit_book_title">Incwadi yezikweletu</string>
+    <string name="credit_book_subtitle">Ababethengi abangu-%1$d · R%2$s</string>
+    <string name="search_customer_hint">Sesha igama noma ucingo</string>
+    <string name="filter_all">Bonke</string>
+    <string name="filter_overdue">Kudlulelwe yisikhathi</string>
+    <string name="filter_near_limit">Seduze nomkhawulo</string>
+    <string name="flagged_section">Abamakiwe</string>
+    <string name="all_customers_section">Bonke ababethengi</string>
+    <string name="add_customer_fab">Engeza umthengi</string>
+
+    <string name="outstanding_label">ESISELELE</string>
+    <string name="overdue_days">Kudlulelwe yizinsuku ezingu-%1$d</string>
+    <string name="record_payment_btn">Rekhoda inkokhelo</string>
+    <string name="add_sale_btn">Engeza ukuthengisa</string>
+    <string name="ledger_section">Incwadi yeleja</string>
+
+    <string name="new_credit_sale_title">Ukuthengisa okusha ngesikweletu</string>
+    <string name="add_item_hint">Engeza into</string>
+    <string name="basket_section">Ubhasikidi</string>
+    <string name="limit_remaining">R%1$s kwa-R%2$s esele</string>
+    <string name="review_sale_btn">Buyekeza ukuthengisa</string>
+    <string name="back_btn">Emuva</string>
+
+    <string name="review_title">Buyekeza Ukuthengisa Ngesikweletu</string>
+    <string name="review_customer">Umthengi</string>
+    <string name="review_current_balance">Ibhalansi yamanje</string>
+    <string name="review_sale_total">Isamba sokuthengisa</string>
+    <string name="review_credit_limit">Umkhawulo wesikweletu</string>
+    <string name="review_new_balance">Ibhalansi entsha</string>
+    <string name="review_limit_exceeded">Umkhawulo wesikweletu udlulisiwe</string>
+    <string name="review_confirm_btn">Qinisekisa Ukuthengisa Ngesikweletu</string>
+
+    <string name="over_limit_title">Lokhu kuthengisa kudlula umkhawulo ka-%1$s</string>
+    <string name="over_limit_body">Ibhalansi izoba ngu-R%1$s ngokumelene nomkhawulo ongu-R%2$s. Uzomakwa ngokudlula umkhawulo kuze kukhokhwe u-R%3$s.</string>
+    <string name="allow_and_log">Vumela futhi urekhode</string>
+    <string name="reduce_basket">Nciphisa ubhasikidi</string>
+
+    <string name="record_payment_title">Rekhoda inkokhelo</string>
+    <string name="amount_received">INANI ELITHOLAKELE</string>
+    <string name="save_payment_btn">Gcina inkokhelo</string>
+    <string name="method_full">Yonke R%1$s</string>
+
+    <string name="add_customer_title">Umthengi omusha</string>
+    <string name="name_label">Igama</string>
+    <string name="mobile_number_label">Inombolo yocingo</string>
+    <string name="credit_limit_label">Umkhawulo wesikweletu</string>
+    <string name="opening_balance_label">Ibhalansi yokuvula</string>
+    <string name="add_and_start_sale_btn">Engeza uqale ukuthengisa</string>
+
+    <string name="payment_due_label">Inkokhelo Ifanele Ngemuva Kwezinsuku</string>
+    <string name="add_customer_btn">Engeza Umthengi</string>
+    <string name="add_customer_start_sale_btn">Engeza Umthengi Uqale Ukuthengisa</string>
+
+    <string name="hint_owner_name">Igama Lomnikazi</string>
+    <string name="hint_owner_phone">Inombolo Yocingo</string>
+
+    <string name="sale_logged_title">U-R%1$s urekhodwe ku-%2$s</string>
+    <string name="new_balance_label">Ibhalansi entsha R%1$s</string>
+    <string name="log_another_sale_btn">Rekhoda elinye ukuthengisa</string>
+    <string name="send_statement_btn">Thumela isitatimende</string>
+
+    <!-- Stock -->
+    <string name="stock_title">Isitoko</string>
+    <string name="search_stock_hint">Sesha isitoko</string>
+    <string name="filter_low">Sincane</string>
+    <string name="filter_out">Siphelile</string>
+    <string name="scan_to_add_btn">Skena ukwengeza isitoko</string>
+    <string name="add_stock_item_fab">Engeza into yesitoko</string>
+
+    <string name="add_stock_title">Into entsha yesitoko</string>
+    <string name="edit_stock_title">Hlela into yesitoko</string>
+    <string name="item_name_label">Igama lento</string>
+    <string name="cost_price_label">Intengo yokuthenga</string>
+    <string name="selling_price_label">Intengo yokuthengisa</string>
+    <string name="quantity_label">Inani elikhona</string>
+    <string name="category_label">Isigaba</string>
+    <string name="low_stock_threshold_label">Isixwayiso sesitoko esincane ku</string>
+    <string name="save_item_btn">Gcina into</string>
+
+    <string name="receive_stock_title">Thola isitoko</string>
+    <string name="quantity_received_label">INANI ELITHOLAKELE</string>
+    <string name="supplier_label">Umphakeli</string>
+    <string name="save_and_scan_next_btn">Gcina bese uskena elandelayo</string>
+
+    <string name="scan_barcode_title">Skena ibhakhodi</string>
+    <string name="scan_coming_soon">Ukuskena ibhakhodi kuyingxenye ye-POE - kuyeza maduze. Sebenzisa \"Engeza into yesitoko\" okwamanje.</string>
+    <string name="hello_blank_fragment">Sawubona blank fragment</string>
+
+    <!-- Messages -->
+    <string name="settings_enable_biometrics_first">Qala ngokuvula ukungena ngesigxivizo</string>
+    <string name="settings_biometric_enabled">Ukungena ngesigxivizo kuvuliwe</string>
+    <string name="settings_biometric_disabled">Ukungena ngesigxivizo kuvaliwe</string>
+    <string name="error_owner_name_required">Igama lomnikazi liyadingeka</string>
+    <string name="error_shop_name_required">Igama lesitolo liyadingeka</string>
+    <string name="error_name_required">Igama liyadingeka</string>
+    <string name="default_no_phone">Alikho inombolo yocingo</string>
+    <string name="sale_statement_coming_soon">Ukulayisha isitatimende kuzofika ku-POE (isitoreji se-blob)</string>
+    <string name="quick_amount_full">Yonke</string>
+
+    <string name="status_ok">KULUNGILE</string>
+    <string name="status_out">KUPHELILE</string>
+    <string name="status_low">KUNCANE</string>
+    <string name="customer_overdue_days">Kudlulelwe ngezinsuku ezingu-%1$d</string>
+    <string name="stock_left">%1$d esele</string>
+    <string name="basket_each">R%1$s inye</string>
+
+    <string name="biometric_prompt_title">Vula i-SpazaBook</string>
+    <string name="biometric_prompt_subtitle">Sebenzisa isigxivizo somunwe noma ubuso</string>
+    <string name="biometric_prompt_cancel">Khansela</string>
+
+    <string name="sale_recorded">Ukuthengisa kurekhodwe ngempumelelo</string>
+    <string name="sale_not_enough_stock">Asikho isitoko esanele se-%1$s</string>
+    <string name="sale_basket_empty">Ubhasikidi ungenalutho</string>
+    <string name="sale_item_count">Izinto ezingu-%1$d</string>
+    <string name="sale_over_limit">R%1$s ngaphezu komkhawulo ka-%2$s</string>
+
+    <string name="default_shop_name">Isitolo Esisha</string>
+
+</resources>

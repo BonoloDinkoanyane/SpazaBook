@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment"
+        android:title="@string/tab_home"
+        android:icon="@drawable/ic_homeicon_foreground"/>
+
+    <item android:id="@+id/creditFragment"
+        android:title="@string/tab_credit"
+        android:icon="@drawable/ic_crediticon_foreground"/>
+
+    <item android:id="@+id/stockFragment"
+        android:title="@string/tab_stock"
+        android:icon="@drawable/ic_stockicon_foreground"/>
+
+    <item android:id="@+id/syncFragment"
+        android:title="@string/tab_sync"
+        android:icon="@drawable/ic_syncicon_foreground"/>
+
+    <item android:id="@+id/settingsFragment"
+        android:title="@string/tab_settings"
+        android:icon="@drawable/ic_settingsicon_foreground"/>
+
+</menu>

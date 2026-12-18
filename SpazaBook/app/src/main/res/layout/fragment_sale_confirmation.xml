@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/aurora_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageButton android:id="@+id/btnClose"
+        android:layout_width="40dp" android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_back" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="64dp" android:layout_height="64dp"
+            android:src="@drawable/ic_check_circle" />
+
+        <TextView android:id="@+id/confirmationTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:gravity="center"
+            android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+
+        <TextView android:id="@+id/confirmationBalance"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/white_60" android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogAnother"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/log_another_sale_btn"
+            app:backgroundTint="@color/accent_purple" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSendStatement"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/send_statement_btn" android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+</LinearLayout>

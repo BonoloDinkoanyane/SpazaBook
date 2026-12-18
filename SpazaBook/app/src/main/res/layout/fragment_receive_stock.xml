@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/aurora_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <ImageButton android:id="@+id/btnClose"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_back" />
+
+        <TextView
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="8dp"
+            android:text="@string/receive_stock_title"
+            android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/receiveItemName"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingTop="16dp">
+
+        <TextView style="@style/FieldLabel" android:text="@string/quantity_received_label" />
+        <EditText android:id="@+id/inputQtyReceived" style="@style/FieldInput" android:inputType="number" />
+
+        <TextView style="@style/FieldLabel" android:text="@string/supplier_label" />
+        <EditText android:id="@+id/inputSupplier" style="@style/FieldInput" android:inputType="text" />
+
+    </LinearLayout>
+
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnSaveReceive"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:text="@string/save_and_scan_next_btn"
+        app:backgroundTint="@color/accent_purple" />
+
+</LinearLayout>

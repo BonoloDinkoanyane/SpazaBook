@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== App / branding ===================== -->
+    <string name="app_name">Spaza Book</string>
+
+    <!-- ===================== Login ===================== -->
+    <string name="login_welcome">Welkom terug</string>
+    <string name="use_fingerprint">Gebruik vingerafdruk om aan te meld</string>
+    <string name="fingerprint">Meld aan met vingerafdruk</string>
+    <string name="login_tagline">Krediet en voorraad, in jou sak</string>
+    <string name="login_prompt">Meld aan by jou winkel</string>
+    <string name="login_prompt_subtitle">Gebruik jou Google-rekening om voort te gaan</string>
+    <string name="sign_in_with_google">Gaan voort met Google</string>
+    <string name="login_offline_note">Werk vanlyn sodra jy aangemeld is</string>
+    <string name="signing_in">Meld aan…</string>
+    <string name="error_no_connection">Koppel aan die internet om aan te meld</string>
+    <string name="error_sign_in_failed">Aanmelding het misluk. Probeer asseblief weer</string>
+    <string name="error_sign_in_cancelled">Aanmelding gekanselleer</string>
+
+    <!-- ===================== Home dashboard ===================== -->
+    <string name="home_shop_name">Madiba Tuck Shop</string>
+    <string name="home_owed_label">Verskuldig aan winkel</string>
+    <string name="home_owed_amount">R4 815</string>
+    <string name="home_owed_sub">oor 27 kliënte</string>
+    <string name="paid_today">Vandag betaal</string>
+    <string name="paid_this_week">Hierdie week betaal</string>
+    <string name="paid_this_month">Hierdie maand betaal</string>
+    <string name="filter_day">Dag</string>
+    <string name="filter_week">Week</string>
+    <string name="filter_month">Maand</string>
+    <string name="log_credit_sale">Teken kredietverkoop aan</string>
+    <string name="take_payment">Ontvang betaling</string>
+
+    <!-- Home dashboard card labels -->
+    <string name="home_customers">Kliënte</string>
+    <string name="home_stock_items">Voorraaditems</string>
+    <string name="home_stock_value">Voorraadwaarde</string>
+    <string name="home_alerts">Waarskuwings</string>
+
+    <!-- Settings: biometric card -->
+    <string name="settings_biometric_title">Biometriese aanmelding</string>
+    <string name="settings_biometric_sub">Gebruik vingerafdruk of gesig-ontsluiting</string>
+    <string name="settings_biometric_enable">Aktiveer</string>
+    <string name="settings_biometric_require">Vereis</string>
+
+
+    <!-- Home: needs-attention + stock -->
+    <string name="needs_attention">Benodig aandag</string>
+    <string name="attention_summary">%1$d agterstallig · %2$d naby limiet · R%3$d blootgestel</string>
+    <string name="stock_running_out">Voorraad raak op</string>
+    <string name="status_overdue">Agterstallig</string>
+    <string name="status_near_limit">Naby limiet</string>
+
+    <!-- ===================== Bottom navigation ===================== -->
+    <string name="tab_home">Tuis</string>
+    <string name="tab_credit">Krediet</string>
+    <string name="tab_stock">Voorraad</string>
+    <string name="tab_sync">Sinkroniseer</string>
+    <string name="tab_settings">Instellings</string>
+
+    <!-- ===================== Sync screen (#12) ===================== -->
+    <string name="sync_title">Sync</string>
+    <string name="sync_subtitle">Changes made offline upload from here</string>
+    <string name="sync_pending_label">PENDING CHANGES</string>
+    <string name="sync_pending">%1$d change(s) waiting to upload</string>
+    <string name="sync_up_to_date">All changes synced</string>
+    <string name="sync_now_btn">Sync now</string>
+    <string name="sync_syncing">Syncing…</string>
+    <string name="sync_result">Synced %1$d · %2$d still waiting</string>
+    <string name="sync_offline">Still offline — %1$d waiting</string>
+
+    <!-- ===================== Settings: general ===================== -->
+    <string name="settings_title">Instellings</string>
+    <string name="settings_profile_header">Winkelprofiel</string>
+    <string name="settings_contact_sample">071 234 5678</string>
+    <string name="settings_edit">Wysig</string>
+    <string name="settings_language_header">Taal</string>
+    <string name="settings_about_header">Oor</string>
+    <string name="settings_about_app">SpazaBook</string>
+    <string name="settings_about_desc">Spaza-winkel krediet- en voorraadboek</string>
+    <string name="settings_about_version">Weergawe 1.0.0</string>
+
+    <!-- Settings: language cards -->
+    <string name="lang_english_title">Engels</string>
+    <string name="lang_english_terms">Kredietboek · Voorraad · Sinkroniseer</string>
+    <string name="lang_zulu_title">isiZulu</string>
+    <string name="lang_zulu_terms">Isikweletu · Isitoko · Vumelanisa</string>
+    <string name="lang_afrikaans_title">Afrikaans</string>
+    <string name="lang_afrikaans_terms">Kredietboek · Voorraad · Sinkroniseer</string>
+
+    <!-- Settings: credit rules -->
+    <string name="settings_credit_header">Kredietreëls</string>
+    <string name="credit_default_limit_label">Verstek kredietlimiet</string>
+    <string name="credit_default_limit_value">R300</string>
+    <string name="credit_overdue_label">Merk as agterstallig na</string>
+    <string name="credit_overdue_value">30 dae</string>
+    <string name="credit_nearlimit_label">Naby-limiet-waarskuwing by</string>
+    <string name="credit_nearlimit_sub">Drempelreël, nie \'n telling nie</string>
+    <string name="credit_nearlimit_value">80%</string>
+    <string name="credit_warn_overlimit">Waarsku voor oor-limiet-verkoop</string>
+
+    <!-- Settings: shop & data -->
+    <string name="settings_data_header">Winkel en data</string>
+    <string name="settings_shop_details">Winkelbesonderhede</string>
+    <string name="settings_export">Voer alle state uit</string>
+    <string name="settings_export_value">CSV / PDF</string>
+    <string name="coming_soon_export">Staat-uitvoer (CSV / PDF) is beplan vir die finale POE, sodra wolkberging gekoppel is.</string>
+
+    <!-- Settings: edit-profile dialog -->
+    <string name="settings_edit_profile_title">Wysig winkelprofiel</string>
+    <string name="hint_shop_name">Winkelnaam</string>
+    <string name="hint_shop_contact">Kontaknommer</string>
+    <string name="action_save">Stoor</string>
+    <string name="action_cancel">Kanselleer</string>
+
+    <!-- ===================== Sync "coming soon" ===================== -->
+    <string name="coming_soon_title">Binnekort beskikbaar</string>
+    <string name="coming_soon_sync">Vanlyn-sinkronisasie is beplan vir die finale POE — dit sal jou aksies in \'n tou plaas terwyl jy vanlyn is en sinkroniseer sodra jy weer koppel.</string>
+    <string name="action_ok">Reg so</string>
+
+    <!-- ===================== Credit book ===================== -->
+    <string name="credit_book_title">Kredietboek</string>
+    <string name="credit_book_subtitle">%1$d kliënte · R%2$s</string>
+    <string name="search_customer_hint">Soek naam of foon</string>
+    <string name="filter_all">Almal</string>
+    <string name="filter_overdue">Agterstallig</string>
+    <string name="filter_near_limit">Naby limiet</string>
+    <string name="flagged_section">Gemerk</string>
+    <string name="all_customers_section">Alle kliënte</string>
+    <string name="add_customer_fab">Voeg kliënt by</string>
+
+    <!-- Customer ledger -->
+    <string name="outstanding_label">UITSTAANDE</string>
+    <string name="overdue_days">Agterstallig %1$d dae</string>
+    <string name="record_payment_btn">Teken betaling aan</string>
+    <string name="add_sale_btn">Voeg verkoop by</string>
+    <string name="ledger_section">Grootboek</string>
+
+    <!-- New credit sale -->
+    <string name="new_credit_sale_title">Nuwe kredietverkoop</string>
+    <string name="add_item_hint">Voeg item by</string>
+    <string name="basket_section">Mandjie</string>
+    <string name="limit_remaining">R%1$s van R%2$s oor</string>
+    <string name="review_sale_btn">Hersien verkoop</string>
+    <string name="back_btn">Terug</string>
+
+    <!-- Review credit sale screen -->
+    <string name="review_title">Hersien kredietverkoop</string>
+    <string name="review_customer">Kliënt</string>
+    <string name="review_current_balance">Huidige balans</string>
+    <string name="review_sale_total">Verkooptotaal</string>
+    <string name="review_credit_limit">Kredietlimiet</string>
+    <string name="review_new_balance">Nuwe balans</string>
+    <string name="review_limit_exceeded">Kredietlimiet oorskry</string>
+    <string name="review_confirm_btn">Bevestig kredietverkoop</string>
+
+    <!-- Auto-hold indicators (#32) -->
+    <string name="status_on_hold">Op wag</string>
+    <string name="hold_reason_over_limit">Oor kredietlimiet</string>
+    <string name="hold_reason_overdue">Betaling agterstallig</string>
+    <string name="hold_reason_both">Oor limiet &amp; agterstallig</string>
+
+    <!-- Over-limit warn -->
+    <string name="over_limit_title">Hierdie verkoop oorskry %1$s se limiet</string>
+    <string name="over_limit_body">Balans sal R%1$s word teen \'n limiet van R%2$s. Hy sal as Oor limiet gemerk word totdat R%3$s betaal is.</string>
+    <string name="allow_and_log">Laat toe en teken verkoop aan</string>
+    <string name="reduce_basket">Verminder die mandjie</string>
+
+    <!-- Record payment -->
+    <string name="record_payment_title">Teken betaling aan</string>
+    <string name="amount_received">BEDRAG ONTVANG</string>
+    <string name="save_payment_btn">Stoor betaling</string>
+    <string name="method_full">Volledig R%1$s</string>
+
+    <!-- Add customer -->
+    <string name="add_customer_title">Nuwe kliënt</string>
+    <string name="name_label">Naam</string>
+    <string name="mobile_number_label">Selnommer</string>
+    <string name="credit_limit_label">Kredietlimiet</string>
+    <string name="opening_balance_label">Openingsbalans</string>
+    <string name="add_and_start_sale_btn">Voeg by en begin \'n verkoop</string>
+
+    <!-- Add customer screen -->
+    <string name="payment_due_label">Betaling verskuldig na (dae)</string>
+    <string name="add_customer_btn">Voeg kliënt by</string>
+    <string name="add_customer_start_sale_btn">Voeg kliënt by en begin verkoop</string>
+
+    <!-- Edit profile dialog hints -->
+    <string name="hint_owner_name">Eienaarnaam</string>
+    <string name="hint_owner_phone">Foonnommer</string>
+
+    <!-- Sale confirmation -->
+    <string name="sale_logged_title">R%1$s aangeteken by %2$s</string>
+    <string name="new_balance_label">Nuwe balans R%1$s</string>
+    <string name="log_another_sale_btn">Teken nog \'n verkoop aan</string>
+    <string name="send_statement_btn">Stuur haar die staat</string>
+
+    <!-- ===================== Stock list ===================== -->
+    <string name="stock_title">Voorraad</string>
+    <string name="search_stock_hint">Soek voorraad</string>
+    <string name="filter_low">Laag</string>
+    <string name="filter_out">Op</string>
+    <string name="scan_to_add_btn">Skandeer om voorraad by te voeg</string>
+    <string name="add_stock_item_fab">Voeg voorraaditem by</string>
+
+    <!-- Add/edit stock -->
+    <string name="add_stock_title">Nuwe voorraaditem</string>
+    <string name="edit_stock_title">Wysig voorraaditem</string>
+    <string name="item_name_label">Itemnaam</string>
+    <string name="cost_price_label">Kosprys</string>
+    <string name="selling_price_label">Verkoopprys</string>
+    <string name="quantity_label">Hoeveelheid op hand</string>
+    <string name="category_label">Kategorie</string>
+    <string name="low_stock_threshold_label">Lae-voorraad-waarskuwing by</string>
+    <string name="save_item_btn">Stoor item</string>
+
+    <!-- Receive stock -->
+    <string name="receive_stock_title">Ontvang voorraad</string>
+    <string name="quantity_received_label">HOEVEELHEID ONTVANG</string>
+    <string name="supplier_label">Verskaffer</string>
+    <string name="save_and_scan_next_btn">Stoor en skandeer volgende</string>
+
+    <!-- Barcode scanner -->
+    <string name="scan_barcode_title">Skandeer \'n strepieskode</string>
+    <string name="scan_coming_soon">Strepieskode-skandering is deel van die POE-bou — binnekort beskikbaar. Gebruik intussen \"Voeg voorraaditem by\".</string>
+    <string name="hello_blank_fragment">Hello leë fragment</string>
+
+
+    <!-- Kotlin messages: settings, validation, misc -->
+    <string name="settings_enable_biometrics_first">Aktiveer eers biometrie</string>
+    <string name="settings_biometric_enabled">Biometriese aanmelding geaktiveer</string>
+    <string name="settings_biometric_disabled">Biometriese aanmelding gedeaktiveer</string>
+    <string name="error_owner_name_required">Eienaarnaam word vereis</string>
+    <string name="error_shop_name_required">Winkelnaam word vereis</string>
+    <string name="error_name_required">Naam word vereis</string>
+    <string name="default_no_phone">Geen foonnommer nie</string>
+    <string name="sale_statement_coming_soon">Staat-uitvoer kom in die POE (blob-berging)</string>
+    <string name="quick_amount_full">Volledig</string>
+
+    <!-- Adapter + helper status text -->
+    <string name="status_ok">REG</string>
+    <string name="status_out">OP</string>
+    <string name="status_low">LAAG</string>
+    <string name="customer_overdue_days">Agterstallig %1$dd</string>
+    <string name="stock_left">%1$d oor</string>
+    <string name="basket_each">R%1$s elk</string>
+
+    <!-- Biometric prompt -->
+    <string name="biometric_prompt_title">Ontsluit SpazaBook</string>
+    <string name="biometric_prompt_subtitle">Gebruik vingerafdruk of gesigherkenning</string>
+    <string name="biometric_prompt_cancel">Kanselleer</string>
+
+    <!-- New credit sale messages -->
+    <string name="sale_recorded">Verkoop suksesvol aangeteken</string>
+    <string name="sale_not_enough_stock">Nie genoeg voorraad vir %1$s nie</string>
+    <string name="sale_basket_empty">Mandjie is leeg</string>
+    <string name="sale_item_count">%1$d items</string>
+    <string name="sale_over_limit">R%1$s oor %2$s se limiet</string>
+
+    <!-- Shop profile fallback -->
+    <string name="default_shop_name">Nuwe winkel</string>
+
+</resources>

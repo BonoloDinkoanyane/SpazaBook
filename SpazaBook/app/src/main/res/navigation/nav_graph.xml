@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.spazabook.ui.home.HomeFragment"
+        android:label="@string/tab_home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_notifications"
+            app:destination="@id/notificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.example.spazabook.ui.home.NotificationsFragment"
+        android:label="@string/notifications" />
+
+    <!-- Credit flow -->
+    <fragment
+        android:id="@+id/creditFragment"
+        android:name="com.example.spazabook.ui.credit.CreditBookFragment"
+        android:label="@string/tab_credit">
+
+        <!-- CreditBook → Ledger -->
+        <action
+            android:id="@+id/action_creditFragment_to_customerLedgerFragment"
+            app:destination="@id/customerLedgerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/customerLedgerFragment"
+        android:name="com.example.spazabook.ui.credit.CustomerLedgerFragment"
+        android:label="Customer ledger">
+
+        <argument android:name="customerId" app:argType="string" />
+
+        <!-- Ledger → RecordPayment -->
+        <action
+            android:id="@+id/action_customerLedgerFragment_to_recordPaymentFragment"
+            app:destination="@id/recordPaymentFragment" />
+
+        <!-- Ledger → NewCreditSale -->
+        <action
+            android:id="@+id/action_customerLedgerFragment_to_newCreditSaleFragment"
+            app:destination="@id/newCreditSaleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newCreditSaleFragment"
+        android:name="com.example.spazabook.ui.credit.NewCreditSaleFragment"
+        android:label="New credit sale">
+
+        <argument android:name="customerId" app:argType="string" />
+
+        <!-- NewCreditSale → OverLimitWarn -->
+        <action
+            android:id="@+id/action_newCreditSale_to_overLimitWarnFragment"
+            app:destination="@id/overLimitWarnFragment" />
+
+        <!-- NewCreditSale → SaleConfirmation -->
+        <action
+            android:id="@+id/action_newCreditSale_to_reviewCreditSale"
+            app:destination="@id/reviewCreditSaleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewCreditSaleFragment"
+        android:name="com.example.spazabook.ui.credit.ReviewCreditSaleFragment"
+        android:label="Review Credit Sale">
+
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+
+        <argument
+            android:name="saleTotal"
+            app:argType="float" />
+
+        <argument
+            android:name="projectedBalance"
+            app:argType="float" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/overLimitWarnFragment"
+        android:name="com.example.spazabook.ui.credit.OverLimitWarnFragment"
+        android:label="Over limit">
+
+        <argument android:name="customerId" app:argType="string" />
+        <argument android:name="basketTotal" app:argType="float" />
+
+        <!-- OverLimitWarn → SaleConfirmation -->
+        <action
+            android:id="@+id/action_overLimitWarn_to_saleConfirmation"
+            app:destination="@id/saleConfirmationFragment" />
+    </dialog>
+
+    <fragment
+        android:id="@+id/recordPaymentFragment"
+        android:name="com.example.spazabook.ui.credit.RecordPaymentFragment"
+        android:label="Record payment">
+
+        <argument android:name="customerId" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addCustomerFragment"
+        android:name="com.example.spazabook.ui.credit.AddCustomerFragment"
+        android:label="New customer">
+
+        <!-- AddCustomer → NewCreditSale -->
+        <action
+            android:id="@+id/action_addCustomer_to_newCreditSale"
+            app:destination="@id/newCreditSaleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/saleConfirmationFragment"
+        android:name="com.example.spazabook.ui.credit.SaleConfirmationFragment"
+        android:label="Sale logged">
+
+        <argument android:name="amount" app:argType="float" />
+        <argument android:name="customerName" app:argType="string" />
+        <argument android:name="newBalance" app:argType="float" />
+        <argument android:name="customerId" app:argType="string" />
+
+        <!-- SaleConfirmation → NewCreditSale -->
+        <action
+            android:id="@+id/action_confirmation_to_newCreditSale"
+            app:destination="@id/newCreditSaleFragment" />
+    </fragment>
+
+    <!-- Stock flow -->
+    <fragment
+        android:id="@+id/stockFragment"
+        android:name="com.example.spazabook.ui.stock.StockListFragment"
+        android:label="@string/tab_stock" />
+
+    <fragment
+        android:id="@+id/addEditStockItemFragment"
+        android:name="com.example.spazabook.ui.stock.AddEditStockItemFragment"
+        android:label="Stock item">
+        <argument android:name="itemId" app:argType="string" app:nullable="true" android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/receiveStockFragment"
+        android:name="com.example.spazabook.ui.stock.ReceiveStockFragment"
+        android:label="Receive stock">
+        <argument android:name="itemId" app:argType="string" app:nullable="true" android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/barcodeScannerFragment"
+        android:name="com.example.spazabook.ui.stock.BarcodeScannerFragment"
+        android:label="@string/scan_barcode_title" />
+
+    <!-- Sync -->
+    <fragment
+        android:id="@+id/syncFragment"
+        android:name="com.example.spazabook.ui.sync.SyncFragment"
+        android:label="@string/tab_sync"
+        tools:layout="@layout/fragment_sync" />
+
+    <!-- Settings -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.spazabook.ui.settings.SettingsFragment"
+        android:label="@string/tab_settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

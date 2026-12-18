@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_warn_card"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="40dp" android:layout_height="40dp"
+        android:src="@drawable/ic_warning" />
+
+    <TextView android:id="@+id/warnTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+
+    <TextView android:id="@+id/warnBody"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/white_60" android:textSize="14sp"
+        android:lineSpacingExtra="2dp" />
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnAllowAndLog"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:backgroundTint="@color/status_near"
+        android:textColor="#141019"
+        android:text="@string/allow_and_log" />
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnReduceBasket"
+        style="?attr/materialButtonOutlinedStyle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/reduce_basket" android:textColor="#FFFFFF" />
+
+</LinearLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/aurora_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnClose"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="@string/add_customer_title"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp">
+
+            <TextView
+                style="@style/FieldLabel"
+                android:text="@string/name_label" />
+
+            <EditText
+                android:id="@+id/inputName"
+                style="@style/FieldInput"
+                android:inputType="textPersonName" />
+
+            <TextView
+                style="@style/FieldLabel"
+                android:text="@string/mobile_number_label" />
+
+            <EditText
+                android:id="@+id/inputPhone"
+                style="@style/FieldInput"
+                android:inputType="phone" />
+
+            <TextView
+                style="@style/FieldLabel"
+                android:text="@string/credit_limit_label" />
+
+            <EditText
+                android:id="@+id/inputCreditLimit"
+                style="@style/FieldInput"
+                android:inputType="numberDecimal"
+                android:text="300" />
+
+            <TextView
+                style="@style/FieldLabel"
+                android:text="@string/payment_due_label" />
+
+            <EditText
+                android:id="@+id/inputPaymentDays"
+                style="@style/FieldInput"
+                android:inputType="number"
+                android:text="7"
+                android:hint="7" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="20dp"
+        android:text="@string/add_customer_btn"
+        app:backgroundTint="@color/accent_purple" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddAndStartSale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:text="@string/add_customer_start_sale_btn"
+        app:backgroundTint="@color/accent_purple" />
+
+</LinearLayout>

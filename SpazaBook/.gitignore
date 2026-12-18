@@ -1,0 +1,49 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Kotlin (Kotlin 2.0+ writes build data here)
+.kotlin/
+
+# Log files
+*.log
+
+# Android Studio captures folder
+captures/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.navigation/
+.cxx/
+
+# Keystore files (signing — never commit these)
+*.jks
+*.keystore
+
+# Firebase config (contains your project's client IDs)
+app/google-services.json
+
+# macOS / Windows OS files
+.DS_Store
+Thumbs.db

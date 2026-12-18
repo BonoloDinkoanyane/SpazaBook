@@ -1,0 +1,42 @@
+[versions]
+agp = "9.4.1"
+coreKtx = "1.19.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.8.0"
+material = "1.14.0"
+activityKtx = "1.13.0"
+constraintlayout = "2.2.2"
+kotlin = "2.4.20"
+google-services = "4.5.0"
+navigation-safe-args = "2.10.1"
+ksp = "2.3.12"
+room = "2.7.2"
+# MockK test-mocking library.
+# Source: MockK, [s.a.]. io.mockk:mockk. [online] Available at: <https://central.sonatype.com/artifact/io.mockk/mockk> [Accessed 2 November 2026].
+mockk = "1.14.9"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+# Room dependency setup adapted from:
+# Android Developers, [s.a.]. Migrate from kapt to KSP. [online] Available at: <https://developer.android.com/build/migrate-to-ksp> [Accessed 27 October 2026].
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+google-services = { id = "com.google.gms.google-services", version.ref = "google-services" }
+androidx-navigation-safeargs = { id = "androidx.navigation.safeargs.kotlin", version.ref = "navigation-safe-args" }
+# KSP plugin declaration pattern from:
+# JetBrains, [s.a.]. Getting started with KSP. [online] Available at: <https://kotlinlang.org/docs/ksp-quickstart.html> [Accessed 27 October 2026].
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

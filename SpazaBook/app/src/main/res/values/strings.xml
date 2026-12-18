@@ -1,0 +1,266 @@
+<resources>
+
+    <!-- ===================== App / branding ===================== -->
+    <string name="app_name">Spaza Book</string>
+
+    <!-- ===================== Login (LoginActivity / activity_login) ===================== -->
+    <string name="login_welcome">Welcome back</string>
+    <string name="use_fingerprint">Use fingerprint to sign in</string>
+    <string name="fingerprint">Log in with fingerprint</string>
+    <string name="login_tagline">Credit &amp; stock, in your pocket</string>
+    <string name="login_prompt">Sign in to your shop</string>
+    <string name="login_prompt_subtitle">Use your Google account to continue</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="login_offline_note">Works offline once you\'re signed in</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="error_no_connection">Connect to the internet to sign in</string>
+    <string name="error_sign_in_failed">Sign-in failed. Please try again</string>
+    <string name="error_sign_in_cancelled">Sign-in cancelled</string>
+
+    <!-- ===================== Home dashboard (HomeFragment / fragment_home) ===================== -->
+    <string name="home_shop_name">Madiba Tuck Shop</string>
+    <string name="home_owed_label">Owed to shop</string>
+    <string name="home_owed_amount">R4 815</string>
+    <string name="home_owed_sub">across 27 customers</string>
+    <string name="paid_today">Paid today</string>
+    <string name="paid_this_week">Paid this week</string>
+    <string name="paid_this_month">Paid this month</string>
+    <string name="filter_day">Day</string>
+    <string name="filter_week">Week</string>
+    <string name="filter_month">Month</string>
+    <string name="log_credit_sale">Log credit sale</string>
+    <string name="take_payment">Take payment</string>
+
+    <!-- Home dashboard card labels -->
+    <string name="home_customers">Customers</string>
+    <string name="home_stock_items">Stock Items</string>
+    <string name="home_stock_value">Stock Value</string>
+    <string name="home_alerts">Alerts</string>
+
+    <!-- Settings: biometric card -->
+    <string name="settings_biometric_title">Biometric Login</string>
+    <string name="settings_biometric_sub">Use fingerprint or face unlock</string>
+    <string name="settings_biometric_enable">Enable</string>
+    <string name="settings_biometric_require">Require</string>
+
+    <!-- Home: needs-attention + stock sections (also used by AttentionAdapter / StockAdapter) -->
+    <string name="needs_attention">Needs attention</string>
+    <string name="attention_summary">%1$d overdue · %2$d near limit · R%3$d exposed</string>
+    <string name="stock_running_out">Stock running out</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_near_limit">Near limit</string>
+
+    <!-- ===================== Bottom navigation tabs (bottom_nav_menu) ===================== -->
+    <string name="tab_home">Home</string>
+    <string name="tab_credit">Credit</string>
+    <string name="tab_stock">Stock</string>
+    <string name="tab_sync">Sync</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- ===================== Sync screen (#12) ===================== -->
+    <string name="sync_title">Sync</string>
+    <string name="sync_subtitle">Changes made offline upload from here</string>
+    <string name="sync_pending_label">PENDING CHANGES</string>
+    <string name="sync_pending">%1$d change(s) waiting to upload</string>
+    <string name="sync_up_to_date">All changes synced</string>
+    <string name="sync_now_btn">Sync now</string>
+    <string name="sync_syncing">Syncing…</string>
+    <string name="sync_result">Synced %1$d · %2$d still waiting</string>
+    <string name="sync_offline">Still offline — %1$d waiting</string>
+
+    <!-- ===================== Settings: general (SettingsFragment / fragment_settings) ===================== -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_profile_header">Shop profile</string>
+    <string name="settings_contact_sample">071 234 5678</string>
+    <string name="settings_edit">Edit</string>
+    <string name="settings_language_header">Language</string>
+    <string name="settings_about_header">About</string>
+    <string name="settings_about_app">SpazaBook</string>
+    <string name="settings_about_desc">Spaza shop credit &amp; stock ledger</string>
+    <string name="settings_about_version">Version 1.0.0</string>
+
+    <!-- Settings: language cards -->
+    <string name="lang_english_title">English</string>
+    <string name="lang_english_terms">Credit book · Stock · Sync</string>
+    <string name="lang_zulu_title">isiZulu</string>
+    <string name="lang_zulu_terms">Isikweletu · Isitoko · Vumelanisa</string>
+    <string name="lang_afrikaans_title">Afrikaans</string>
+    <string name="lang_afrikaans_terms">Kredietboek · Voorraad · Sinkroniseer</string>
+
+    <!-- Settings: credit rules (display stubs — real values live in the API) -->
+    <string name="settings_credit_header">Credit rules</string>
+    <string name="credit_default_limit_label">Default credit limit</string>
+    <string name="credit_default_limit_value">R300</string>
+    <string name="credit_overdue_label">Flag as overdue after</string>
+    <string name="credit_overdue_value">30 days</string>
+    <string name="credit_nearlimit_label">Near-limit warning at</string>
+    <string name="credit_nearlimit_sub">Threshold rule, not a score</string>
+    <string name="credit_nearlimit_value">80%</string>
+    <string name="credit_warn_overlimit">Warn before over-limit sale</string>
+
+    <!-- Settings: shop &amp; data (export disabled until POE) -->
+    <string name="settings_data_header">Shop &amp; data</string>
+    <string name="settings_shop_details">Shop details</string>
+    <string name="settings_export">Export all statements</string>
+    <string name="settings_export_value">CSV / PDF</string>
+    <string name="coming_soon_export">Statement export (CSV / PDF) is planned for the final POE, once cloud storage is wired up.</string>
+
+    <!-- Settings: edit-profile dialog (dialog_edit_profile) -->
+    <string name="settings_edit_profile_title">Edit shop profile</string>
+    <string name="hint_shop_name">Shop name</string>
+    <string name="hint_shop_contact">Contact number</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- ===================== Sync "coming soon" alert (MainActivity) ===================== -->
+    <string name="coming_soon_title">Coming soon</string>
+    <string name="coming_soon_sync">Offline sync is planned for the final POE — it will queue your actions while offline and sync once you reconnect.</string>
+    <string name="action_ok">Got it</string>
+
+    <!-- ===================== Credit book (CreditBookFragment) ===================== -->
+    <string name="credit_book_title">Credit book</string>
+    <string name="credit_book_subtitle">%1$d customers · R%2$s</string>
+    <string name="search_customer_hint">Search name or phone</string>
+    <string name="filter_all">All</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_near_limit">Near limit</string>
+    <string name="flagged_section">Flagged</string>
+    <string name="all_customers_section">All customers</string>
+    <string name="add_customer_fab">Add customer</string>
+
+    <!-- Customer ledger -->
+    <string name="outstanding_label">OUTSTANDING</string>
+    <string name="overdue_days">Overdue %1$d days</string>
+    <string name="record_payment_btn">Record payment</string>
+    <string name="add_sale_btn">Add sale</string>
+    <string name="ledger_section">Ledger</string>
+
+    <!-- New credit sale -->
+    <string name="new_credit_sale_title">New credit sale</string>
+    <string name="add_item_hint">Add item</string>
+    <string name="basket_section">Basket</string>
+    <string name="limit_remaining">R%1$s of R%2$s left</string>
+    <string name="review_sale_btn">Review sale</string>
+    <string name="back_btn">Back</string>
+
+    <!-- Review credit sale screen -->
+    <string name="review_title">Review Credit Sale</string>
+    <string name="review_customer">Customer</string>
+    <string name="review_current_balance">Current Balance</string>
+    <string name="review_sale_total">Sale Total</string>
+    <string name="review_credit_limit">Credit Limit</string>
+    <string name="review_new_balance">New Balance</string>
+    <string name="review_limit_exceeded">Credit limit exceeded</string>
+    <string name="review_confirm_btn">Confirm Credit Sale</string>
+
+    <!-- Auto-hold indicators (#32) -->
+    <string name="status_on_hold">On hold</string>
+    <string name="hold_reason_over_limit">Over credit limit</string>
+    <string name="hold_reason_overdue">Payment overdue</string>
+    <string name="hold_reason_both">Over limit &amp; overdue</string>
+
+    <!-- Over-limit warn -->
+    <string name="over_limit_title">This sale goes over %1$s\'s limit</string>
+    <string name="over_limit_body">Balance would become R%1$s against a R%2$s limit. He\'ll be flagged Over limit until R%3$s is paid.</string>
+    <string name="allow_and_log">Allow and log sale</string>
+    <string name="reduce_basket">Reduce the basket</string>
+
+    <!-- Record payment -->
+    <string name="record_payment_title">Record payment</string>
+    <string name="amount_received">AMOUNT RECEIVED</string>
+    <string name="save_payment_btn">Save payment</string>
+    <string name="method_full">Full R%1$s</string>
+
+    <!-- Add customer -->
+    <string name="add_customer_title">New customer</string>
+    <string name="name_label">Name</string>
+    <string name="mobile_number_label">Mobile number</string>
+    <string name="credit_limit_label">Credit limit</string>
+    <string name="opening_balance_label">Opening balance</string>
+    <string name="add_and_start_sale_btn">Add and start a sale</string>
+
+    <!-- Add customer screen -->
+    <string name="payment_due_label">Payment Due After (Days)</string>
+    <string name="add_customer_btn">Add Customer</string>
+    <string name="add_customer_start_sale_btn">Add Customer and Start Sale</string>
+
+    <!-- Edit profile dialog hints -->
+    <string name="hint_owner_name">Owner Name</string>
+    <string name="hint_owner_phone">Phone Number</string>
+
+    <!-- Sale confirmation -->
+    <string name="sale_logged_title">R%1$s logged to %2$s</string>
+    <string name="new_balance_label">New balance R%1$s</string>
+    <string name="log_another_sale_btn">Log another sale</string>
+    <string name="send_statement_btn">Send her the statement</string>
+
+    <!-- ===================== Stock list (StockListFragment) ===================== -->
+    <string name="stock_title">Stock</string>
+    <string name="search_stock_hint">Search stock</string>
+    <string name="filter_low">Low</string>
+    <string name="filter_out">Out</string>
+    <string name="scan_to_add_btn">Scan to add stock</string>
+    <string name="add_stock_item_fab">Add stock item</string>
+
+    <!-- Add/edit stock -->
+    <string name="add_stock_title">New stock item</string>
+    <string name="edit_stock_title">Edit stock item</string>
+    <string name="item_name_label">Item name</string>
+    <string name="cost_price_label">Cost price</string>
+    <string name="selling_price_label">Selling price</string>
+    <string name="quantity_label">Quantity on hand</string>
+    <string name="category_label">Category</string>
+    <string name="low_stock_threshold_label">Low stock warning at</string>
+    <string name="save_item_btn">Save item</string>
+
+    <!-- Receive stock -->
+    <string name="receive_stock_title">Receive stock</string>
+    <string name="quantity_received_label">QUANTITY RECEIVED</string>
+    <string name="supplier_label">Supplier</string>
+    <string name="save_and_scan_next_btn">Save and scan next</string>
+
+    <!-- Barcode scanner -->
+    <string name="scan_barcode_title">Scan a barcode</string>
+    <string name="scan_coming_soon">Barcode scanning is part of the POE build — coming soon. Use \"Add stock item\" for now.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Kotlin messages: settings, validation, misc -->
+    <string name="settings_enable_biometrics_first">Enable biometrics first</string>
+    <string name="settings_biometric_enabled">Biometric login enabled</string>
+    <string name="settings_biometric_disabled">Biometric login disabled</string>
+    <string name="error_owner_name_required">Owner name is required</string>
+    <string name="error_shop_name_required">Shop name is required</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="default_no_phone">No phone number</string>
+    <string name="sale_statement_coming_soon">Statement export ships in the POE (blob storage)</string>
+    <string name="quick_amount_full">Full</string>
+
+    <!-- Adapter + helper status text -->
+    <string name="status_ok">OK</string>
+    <string name="status_out">OUT</string>
+    <string name="status_low">LOW</string>
+    <string name="customer_overdue_days">Overdue %1$dd</string>
+    <string name="stock_left">%1$d left</string>
+    <string name="basket_each">R%1$s each</string>
+
+    <!-- Biometric prompt -->
+    <string name="biometric_prompt_title">Unlock SpazaBook</string>
+    <string name="biometric_prompt_subtitle">Use fingerprint or face recognition</string>
+    <string name="biometric_prompt_cancel">Cancel</string>
+
+    <!-- New credit sale messages -->
+    <string name="sale_recorded">Sale successfully recorded</string>
+    <string name="sale_not_enough_stock">Not enough stock for %1$s</string>
+    <string name="sale_basket_empty">Basket is empty</string>
+    <string name="sale_item_count">%1$d items</string>
+    <string name="sale_over_limit">R%1$s over %2$s\'s limit</string>
+
+    <!-- Shop profile fallback -->
+    <string name="default_shop_name">New Shop</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Notifications</string>
+    <string name="clear_all">Clear All</string>
+
+</resources>
