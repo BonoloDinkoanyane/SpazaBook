@@ -1,17 +1,6 @@
 
 # SpazaBook
 
-## Group Members
-
-| Name | Student Number |
-|---|---|
-| Bonolo Dinkoanyane | ST10443065 |
-| Joradan Harding | ST10439633 |
-| Tiisetso Lebeola | ST10092101 |
-| Lindokuhle Makhubalo | ST10081087 |
-
----
-
 A mobile credit-book and stock-management application built for South African spaza shop owners enabling them to track customer credit, record repayments, and manage inventory from their mobile device.
 
 ---
